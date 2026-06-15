@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# VS Code
+#.vscode/
+
+# Local data directories
+backup_stuff/
+incoming_emails/
+processed_output/
+attachments/
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
